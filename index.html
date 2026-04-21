@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotate Animation</title>
+<style>
+  .box {
+    width: 700px;
+    height: 10px;
+    background-color: #32070b;
+    margin: 350px auto;
+    animation:rotatebox 1s linear infinite;
+  }
+  @keyframes rotatebox {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+  <h2 style="text-align:center;">Rotate</h2>
+  <div class="box"></div>
+</body>
+</html>
